@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept valid record,Manual review confirms required fields are present,PASS,practice-data.csv
+T02,Missing or empty input,Reject missing required field,Manual review identifies missing sample_id,PASS,Synthetic test case
+T03,Constraint violation,Reject unsupported sensor type,Manual review identifies unsupported pressure sensor,PASS,Synthetic test case
