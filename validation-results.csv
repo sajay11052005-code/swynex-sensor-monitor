@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,Accept valid record,Manual review confirms required fields are present,PASS,practice-data.csv
-T02,Missing or empty input,Reject missing required field,Manual review identifies missing sample_id,PASS,Synthetic test case
-T03,Constraint violation,Reject unsupported sensor type,Manual review identifies unsupported pressure sensor,PASS,Synthetic test case
+T01,Normal input,Accept a complete valid-format record,Sample SAMPLE-0001 exists and contains all six fields,NOT RUN,practice-data.csv
+T02,Missing or empty input,Identify missing required field,No execution performed; synthetic missing-field case documented,NOT RUN,Synthetic test case
+T03,Constraint violation,Identify unsupported sensor type,Pressure is absent from supplied records; rejection rule not confirmed,NOT RUN,practice-data.csv and data-dictionary.csv
