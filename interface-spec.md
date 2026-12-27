@@ -41,7 +41,7 @@ The project defines virtual interfaces for voltage, current and temperature sens
 - Threshold uses the same unit as the sensor value.
 - Supported sensor types are voltage, current and temperature.
 - Supported statuses are open, pending and closed.
-- Missing required fields must not be silently replaced.
+- Missing required fields must not be silently replaced
 
 ## 5. Validation Requirements
 Three cases will be tested:
